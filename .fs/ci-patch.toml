@@ -7,4 +7,4 @@ fs-core-code = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", re
 fs-core-time = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
 fs-core-value = { git = "https://github.com/FreeSynergy-Net/fs-core-registry", rev = "d17fbc62628d60e324f668cc704035f4ab375ca7" }
 fs-object = { git = "https://github.com/FreeSynergy-Net/fs-core-object", rev = "6c324cec047532991f5b6325e0fef050363f6b49" }
-fs-object-decimal-number = { git = "https://github.com/FreeSynergy-Net/fs-object-decimal-number", rev = "212377db43b7eab0073c287d1831cffffb56735c" }
+fs-object-decimal-number = { git = "https://github.com/FreeSynergy-Net/fs-object-decimal-number", rev = "32034f9a17aa844ef01ad5faa0fb29a5e9852255" }
