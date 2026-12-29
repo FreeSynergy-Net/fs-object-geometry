@@ -8,7 +8,7 @@
 //! the field's business (a composite slot is never weaker than its leaf kind), never a change of the kind. A weakening is a breaking
 //! change of a kind: the golden row in `tests/declaration.rs` turns red and forces the `VERSION` step in the same head.
 
-use fs_object::{AiCeiling, CheckToken, Declared, Kind, Marking, Sight};
+use fs_core_objects::{AiCeiling, CheckToken, Declared, Kind, Marking, Sight};
 
 use crate::{Admit, Bounds, Ceiling, Extent, Frame, GeometryProblem, Point};
 

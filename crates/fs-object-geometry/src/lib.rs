@@ -12,7 +12,7 @@
 //! Not here: shapes, path text (the format packages), drag meaning, engines. Earth coordinates are another value (`fs-object-geo-point`):
 //! a canvas point is no latitude.
 //!
-//! The crate depends on `fs-object` and `fs-object-decimal-number` among the FreeSynergy crates.
+//! The crate depends on `fs-core-objects` and `fs-object-decimal-number` among the FreeSynergy crates.
 
 #![deny(missing_docs)]
 #![warn(clippy::pedantic)]

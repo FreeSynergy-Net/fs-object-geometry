@@ -15,4 +15,4 @@ categories = ["mathematics", "graphics"]
 # The exact number: sum, difference, scale, order. Geometry holds no float and no number type of its own.
 fs-object-decimal-number = { version = "0.1.0", registry = "freesynergy" }
 # The object contract: the kinds implement `Kind`, the contract makes the object.
-fs-object = { version = "0.9.0", registry = "freesynergy" }
+fs-core-objects = { version = "0.11.0", registry = "freesynergy" }
